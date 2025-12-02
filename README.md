@@ -82,15 +82,6 @@ courier-service/
 3. **chat_messages** - Customer support messages
 4. **settings** - System configuration (pricing, tax)
 
-## Default Credentials
-
-### Admin Account
-- Email: `admin@courier.com`
-- Password: `admin123`
-
-### Sample Customer Account
-- Email: `customer@example.com`
-- Password: `customer123`
 
 ## Environment Variables
 
@@ -100,7 +91,7 @@ Create a `.env.local` file in the root directory:
 DB_HOST=localhost
 DB_USER=root
 DB_PASSWORD=your_mysql_password
-DB_NAME=courier_service
+DB_NAME
 \`\`\`
 
 ## Setup Instructions

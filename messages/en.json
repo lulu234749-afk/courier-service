@@ -1,0 +1,708 @@
+{
+  "common": {
+    "email": "Email",
+    "emailPlaceholder": "you@example.com",
+    "password": "Password",
+    "passwordPlaceholder": "••••••••",
+    "signIn": "Sign In",
+    "signUp": "Sign Up",
+    "loading": "Loading...",
+    "noAccount": "Don't have an account?",
+    "forgotPassword": "Forgot password?",
+    "login": {
+      "kicker": "LOGIN",
+      "title": "Welcome Back",
+      "subtitle": "Sign in to your account to continue",
+      "description": "Enter your credentials to access your account",
+      "email": "Email Address",
+      "password": "Password",
+      "rememberMe": "Remember me",
+      "forgotPassword": "Forgot Password?",
+      "signIn": "Sign In",
+      "noAccount": "Don't have an account?",
+      "signUpNow": "Sign up now",
+      "signInGoogle": "Continue with Google",
+      "signInFacebook": "Continue with Facebook",
+      "invalidCredentials": "Invalid email or password",
+      "genericError": "Something went wrong. Please try again.",
+      "emailPlaceholder": "you@example.com",
+      "passwordPlaceholder": "••••••••",
+      "loading": "Signing in...",
+      "emailRequired": "Email is required",
+      "passwordRequired": "Password is required",
+      "invalidEmail": "Please enter a valid email address",
+      "passwordMinLength": "Password must be at least 6 characters",
+      "accountLocked": "Your account has been locked due to multiple failed attempts. Please try again later.",
+      "sessionExpired": "Your session has expired. Please log in again.",
+      "twoFactorRequired": "Two-factor authentication required for this account."
+    }
+  },
+  "Navbar": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "pricing": "Pricing",
+    "track": "Track Shipment",
+    "contact": "Contact",
+    "login": "Login",
+    "signup": "Sign Up",
+    "dashboard": "Dashboard",
+    "logout": "Logout",
+    "support": "Support",
+    "faq": "FAQ",
+    "blog": "Blog",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  },
+  "Footer": {
+    "copyright": "© {year} JINGO EXPRESS DELIVERY",
+    "about": "About Company",
+    "quickLinks": "Quick Links",
+    "contact": "Contact Us",
+    "followUs": "Follow Us",
+    "allRightsReserved": "All rights reserved",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfService": "Terms of Service",
+    "faq": "FAQ",
+    "support": "Support",
+    "blog": "Blog"
+  },
+  "hero": {
+    "title": "Fast & Reliable Logistics Solutions",
+    "subtitle": "Your trusted partner for worldwide shipping and delivery services",
+    "trackPlaceholder": "Enter tracking number",
+    "trackButton": "Track Now",
+    "getQuote": "Get a Quote",
+    "learnMore": "Learn More"
+  },
+  "tracking": {
+    "title": "Track Your Shipment",
+    "trackingNumber": "Tracking Number",
+    "status": "Status",
+    "location": "Current Location",
+    "estimatedDelivery": "Estimated Delivery",
+    "history": "Tracking History",
+    "noResults": "No shipment found with this tracking number",
+    "enterTracking": "Please enter a tracking number",
+    "lastUpdated": "Last Updated",
+    "shipmentDetails": "Shipment Details",
+    "trackingUpdated": "Tracking information updated",
+    "placeholder": "Enter tracking number",
+    "track": "Track Shipment",
+    "currentLocation": "Current Location"
+  },
+  "admin": {
+    "dashboard": "Admin Dashboard",
+    "orders": "Manage Orders",
+    "users": "Manage Users",
+    "tracking": "Tracking Management",
+    "branding": "Branding",
+    "analytics": "Analytics",
+    "settings": "Admin Settings",
+    "reports": "Reports",
+    "logs": "System Logs",
+    "roles": "User Roles",
+    "permissions": "Permissions"
+  },
+  "order": {
+    "placeOrder": "Place Order",
+    "senderInfo": "Sender Information",
+    "recipientInfo": "Recipient Information",
+    "packageDetails": "Package Details",
+    "deliveryType": "Delivery Type",
+    "standard": "Standard",
+    "express": "Express",
+    "overnight": "Overnight",
+    "submit": "Submit Order",
+    "cancel": "Cancel",
+    "pending": "Pending",
+    "inTransit": "In Transit",
+    "delivered": "Delivered",
+    "cancelled": "Cancelled",
+    "trackingNumber": "Tracking Number",
+    "weight": "Weight",
+    "dimensions": "Dimensions",
+    "fragile": "Fragile",
+    "insurance": "Insurance",
+    "paymentMethod": "Payment Method",
+    "orderSummary": "Order Summary",
+    "cashOnDelivery": "Cash on Delivery",
+    "paidOnline": "Paid Online",
+    "create": {
+      "title": "Create New Order",
+      "senderInfo": "Sender Information",
+      "recipientInfo": "Recipient Information",
+      "packageDetails": "Package Details",
+      "deliveryOptions": "Delivery Options",
+      "reviewOrder": "Review Order",
+      "continue": "Continue",
+      "placeOrder": "Place Order",
+      "back": "Back",
+      "weight": "Package Weight (kg)",
+      "dimensions": "Dimensions (cm)",
+      "length": "Length",
+      "width": "Width",
+      "height": "Height",
+      "description": "Package Description",
+      "deliveryType": "Delivery Type",
+      "standard": "Standard",
+      "express": "Express",
+      "overnight": "Overnight",
+      "fragile": "Fragile Item",
+      "insurance": "Add Insurance",
+      "paymentMethod": "Payment Method",
+      "payOnline": "Pay Online",
+      "cashOnDelivery": "Cash on Delivery",
+      "weightRequired": "Weight is required",
+      "dimensionsRequired": "All dimensions are required",
+      "descriptionRequired": "Package description is required",
+      "deliveryTypeRequired": "Delivery type is required",
+      "weightMin": "Weight must be greater than 0",
+      "dimensionMin": "Dimensions must be greater than 0"
+    }
+  },
+  "chat": {
+    "title": "Customer Support",
+    "selectOrder": "Select an order to discuss",
+    "typeMessage": "Type your message...",
+    "send": "Send",
+    "admin": "Admin",
+    "you": "You",
+    "chatHistory": "Chat History",
+    "noMessages": "No messages yet",
+    "newMessage": "New Message",
+    "messagePlaceholder": "Write your message here...",
+    "reply": "Reply",
+    "closeChat": "Close Chat",
+    "endChat": "End Chat"
+  },
+  "contact": {
+    "title": "Get in touch",
+    "subtitle": "Have a question? We're here to help.",
+    "formTitle": "Send us a message",
+    "formDesc": "We typically reply within 24 hours.",
+    "name": "Name",
+    "namePlaceholder": "Your full name",
+    "email": "Email",
+    "emailPlaceholder": "you@example.com",
+    "message": "Message",
+    "messagePlaceholder": "Tell us about your project",
+    "send": "Send Message",
+    "sending": "Sending...",
+    "successMsg": "Your message has been sent successfully",
+    "errorMsg": "Failed to send message. Please try again",
+    "phone": "Phone Number",
+    "subject": "Subject",
+    "clear": "Clear",
+    "sendAnother": "Send another",
+    "officeTitle": "Our Office",
+    "officeAddress": "123 Logistics Ave, Suite 400\nCity, Country",
+    "phoneLabel": "Phone:",
+    "emailLabel": "Email:",
+    "hoursLabel": "Hours:",
+    "officeImgAlt": "Office building",
+    "getStartedTitle": "Ready to ship?",
+    "getStartedDesc": "Create an account or get a quote for your shipment. Our team will help you choose the best option.",
+    "trackButton": "Track Shipment"
+  },
+  "pricing": {
+    "title": "Pricing Plans",
+    "subtitle": "Choose a plan that fits your needs",
+    "basic": {
+      "name": "Basic",
+      "description": "Perfect for individuals",
+      "features": [
+        "Up to 5 shipments per month",
+        "Standard delivery",
+        "Email support"
+      ]
+    },
+    "standard": {
+      "name": "Standard",
+      "description": "Ideal for small businesses",
+      "features": [
+        "Up to 20 shipments per month",
+        "Express delivery",
+        "Priority email support",
+        "Real-time tracking"
+      ]
+    },
+    "premium": {
+      "name": "Premium",
+      "description": "Best for large enterprises",
+      "features": [
+        "Unlimited shipments",
+        "Overnight delivery",
+        "24/7 phone support",
+        "Dedicated account manager",
+        "Custom integrations"
+      ]
+    },
+    "loading": "Loading...",
+    "popular": "Most Popular",
+    "selected": "Selected",
+    "select": "Select Plan",
+    "getStarted": "Get Started",
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "q1": {
+        "question": "Can I change my plan anytime?",
+        "answer": "Yes, you can upgrade or downgrade your plan at any time. Changes take effect immediately."
+      },
+      "q2": {
+        "question": "Is there a free trial available?",
+        "answer": "Yes, we offer a 14-day free trial for all plans. No credit card required."
+      },
+      "q3": {
+        "question": "What payment methods do you accept?",
+        "answer": "We accept all major credit cards, PayPal, and bank transfers for annual plans."
+      }
+    }
+  },
+  "notifications": {
+    "newOrder": "New order received",
+    "orderUpdated": "Order status updated",
+    "messageReceived": "You have a new message",
+    "shipmentDelivered": "Shipment delivered successfully",
+    "shipmentDelayed": "Shipment delayed",
+    "errorOccurred": "An error occurred",
+    "systemAlert": "System Alert",
+    "orderCreated": "Order created successfully",
+    "paymentProcessed": "Payment processed successfully"
+  },
+  "modals": {
+    "confirmDeleteTitle": "Are you sure?",
+    "confirmDeleteMessage": "This action cannot be undone.",
+    "ok": "OK",
+    "cancel": "Cancel",
+    "close": "Close",
+    "proceed": "Proceed",
+    "discardChanges": "Discard Changes",
+    "confirmAction": "Confirm Action",
+    "warning": "Warning"
+  },
+  "errors": {
+    "requiredField": "This field is required",
+    "invalidEmail": "Please enter a valid email",
+    "minLength": "Input is too short",
+    "maxLength": "Input is too long",
+    "networkError": "Network error. Please try again",
+    "unknownError": "An unknown error occurred",
+    "invalidTrackingNumber": "Invalid tracking number",
+    "permissionDenied": "Permission denied",
+    "notFound": "Item not found",
+    "paymentFailed": "Payment failed. Please try again"
+  },
+  "dashboard": {
+    "overview": {
+      "title": "Dashboard Overview",
+      "totalOrders": "Total Orders",
+      "pendingOrders": "Pending Orders",
+      "inTransit": "In Transit",
+      "delivered": "Delivered",
+      "recentActivity": "Recent Activity",
+      "viewAll": "View All"
+    },
+    "orders": {
+      "title": "My Orders",
+      "trackingNumber": "Tracking Number",
+      "status": "Status",
+      "date": "Date",
+      "amount": "Amount",
+      "actions": "Actions",
+      "viewDetails": "View Details",
+      "noOrders": "No orders found",
+      "track": "Track"
+    },
+    "profile": {
+      "title": "Profile Settings",
+      "personalInfo": "Personal Information",
+      "updateProfile": "Update Profile",
+      "changePassword": "Change Password",
+      "notifications": "Notifications",
+      "preferences": "Preferences",
+      "saveChanges": "Save Changes"
+    },
+    "settings": "Settings",
+    "support": "Support",
+    "totalOrders": "Total Orders",
+    "successful": "Successful",
+    "cancelled": "Cancelled",
+    "totalSpent": "Total Spent",
+    "quickActions": "Quick Actions",
+    "deliveredOrders": "Delivered Orders",
+    "viewDetails": "View Details",
+    "manageAccount": "Manage Account"
+  },
+  "about": {
+    "title": "About Us",
+    "subtitle": "Leading the way in global logistics",
+    "description": "We provide comprehensive shipping and logistics solutions worldwide with a focus on speed, reliability, and customer satisfaction.",
+    "mission": "Our mission is to deliver excellence in logistics.",
+    "missionText": "We strive to provide the fastest and most reliable shipping solutions, connecting businesses and individuals globally with unmatched service quality.",
+    "vision": "Our vision is to be the most trusted shipping partner worldwide.",
+    "visionText": "We envision a world where distance is no barrier to commerce, with seamless logistics solutions connecting every corner of the globe.",
+    "valuesTitle": "Our Core Values",
+    "valueGlobal": "Global Reach",
+    "valueGlobalDesc": "Connecting businesses worldwide with reliable shipping solutions.",
+    "valueReliability": "Reliability",
+    "valueReliabilityDesc": "Consistent, dependable service you can count on.",
+    "valueSecurity": "Security",
+    "valueSecurityDesc": "Ensuring your packages arrive safely and securely.",
+    "valueExcellence": "Excellence",
+    "valueExcellenceDesc": "Committed to delivering the highest quality service.",
+    "statsTitle": "Our Impact",
+    "statClients": "Happy Clients",
+    "statShipments": "Shipments Delivered",
+    "statCountries": "Countries Served",
+    "teamTitle": "Our Leadership Team",
+    "teamSubtitle": "Meet the experts driving our success",
+    "ceoName": "John Smith",
+    "ceoTitle": "Chief Executive Officer",
+    "ceoBio": "With over 15 years of logistics experience, John leads our strategic vision.",
+    "ctoName": "Sarah Johnson",
+    "ctoTitle": "Chief Technology Officer",
+    "ctoBio": "Sarah drives innovation in our tech infrastructure and automation.",
+    "cooName": "Michael Brown",
+    "cooTitle": "Chief Operations Officer",
+    "cooBio": "Michael oversees our global operations and supply chain management.",
+    "historyTitle": "Our Journey",
+    "historyIntro": "Founded in 2010, we started as a small regional courier service with a big dream.",
+    "historyMilestone1": "2012: Expanded to national coverage",
+    "historyMilestone2": "2015: Launched international shipping",
+    "historyMilestone3": "2018: Acquired major logistics partner",
+    "historyMilestone4": "2020: Achieved carbon-neutral operations",
+    "historyMilestone5": "2023: Reached 1 million satisfied customers",
+    "awardsTitle": "Recognition & Awards",
+    "award1": "Logistics Company of the Year 2022",
+    "award2": "Green Logistics Initiative Award 2021",
+    "award3": "Customer Excellence Award 2020",
+    "award4": "Fastest Growing Courier 2019"
+  },
+  "services": {
+    "title": "Our Services",
+    "description": "Explore our comprehensive range of logistics services designed to meet your shipping and delivery needs. From air freight to customs support, we provide end-to-end solutions for your business.",
+    "airFreight": "Air Freight",
+    "airFreightDesc": "Fast international air cargo services",
+    "oceanFreight": "Ocean Freight",
+    "oceanFreightDesc": "Cost-effective sea shipping solutions",
+    "landTransport": "Land Transport",
+    "landTransportDesc": "Reliable ground transportation",
+    "cargoStorage": "Cargo Storage",
+    "cargoStorageDesc": "Secure warehousing facilities",
+    "expressDelivery": "Express Delivery",
+    "expressDeliveryDesc": "Priority handling for urgent shipments",
+    "customsSupport": "Customs Support",
+    "customsSupportDesc": "Assistance with import/export regulations",
+    "packaging": "Packaging Solutions",
+    "packagingDesc": "Professional packaging for fragile and valuable items",
+    "insurance": "Package Insurance",
+    "insuranceDesc": "Comprehensive coverage for high-value shipments",
+    "pickup": "Pickup Service",
+    "pickupDesc": "Scheduled pickup from your location",
+    "delivery": "Delivery Options",
+    "deliveryDesc": "Flexible delivery solutions for any schedule",
+    "tracking": "Advanced Tracking",
+    "trackingDesc": "Real-time shipment visibility",
+    "returns": "Return Management",
+    "returnsDesc": "Streamlined return process for e-commerce",
+    "fulfillment": "Order Fulfillment",
+    "fulfillmentDesc": "Complete fulfillment services for businesses"
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "subtitle": "Find answers to common questions about our services",
+    "shipping": {
+      "title": "Shipping & Delivery",
+      "q1": {
+        "question": "How long does delivery take?",
+        "answer": "Delivery times vary based on the shipping option selected and destination. Standard shipping typically takes 3-7 business days, express shipping 1-3 business days, and overnight shipping delivers the next business day."
+      },
+      "q2": {
+        "question": "What shipping options do you offer?",
+        "answer": "We offer standard, express, and overnight shipping options. Details about each service can be found on our services page."
+      },
+      "q3": {
+        "question": "Do you ship internationally?",
+        "answer": "Yes, we offer international shipping to many countries. International shipping times and costs vary by destination."
+      },
+      "q4": {
+        "question": "What items can't I ship?",
+        "answer": "We cannot ship hazardous materials, perishable items, or any items prohibited by law. Please contact us if you're unsure about shipping restrictions for specific items."
+      }
+    },
+    "tracking": {
+      "title": "Tracking & Delivery",
+      "q1": {
+        "question": "How do I track my shipment?",
+        "answer": "You can track your shipment by entering the tracking number on our tracking page or through the tracking section of our website."
+      },
+      "q2": {
+        "question": "What if my package is lost or damaged?",
+        "answer": "If your package is lost or damaged, please contact our customer support team immediately. We will work with you to resolve the issue according to our terms and conditions."
+      },
+      "q3": {
+        "question": "Can I change the delivery address after shipping?",
+        "answer": "Once a package is in transit, address changes may not always be possible. Please contact our support team immediately if you need to change the delivery address."
+      }
+    },
+    "payment": {
+      "title": "Payment & Billing",
+      "q1": {
+        "question": "What payment methods do you accept?",
+        "answer": "We accept all major credit cards, PayPal, and bank transfers for annual plans."
+      },
+      "q2": {
+        "question": "Do you offer package insurance?",
+        "answer": "Yes, we offer optional package insurance for valuable shipments. Insurance can be added during the shipping process."
+      },
+      "q3": {
+        "question": "Can I cancel a shipment?",
+        "answer": "You can cancel a shipment before it has been picked up or processed. Once a package is in transit, cancellation is not possible, but you may be able to request a return depending on the service."
+      }
+    },
+    "general": {
+      "title": "General Questions",
+      "q1": {
+        "question": "How do I contact customer support?",
+        "answer": "You can reach our customer support team through our contact page, by email, or by phone during business hours."
+      },
+      "q2": {
+        "question": "What are your business hours?",
+        "answer": "We operate Monday through Friday from 8 AM to 6 PM EST. Our online services are available 24/7."
+      }
+    }
+  },
+  "terms": {
+    "title": "Terms of Service",
+    "subtitle": "Legal terms and conditions for using our services",
+    "introduction": {
+      "title": "Introduction",
+      "content": "These Terms of Service govern your use of our courier services. By accessing and using our services, you accept and agree to be bound by these terms. If you do not agree to these terms, you may not use our services."
+    },
+    "services": {
+      "title": "Use of Services",
+      "content": "Our courier services are provided for legal purposes only. You agree not to use our services for any illegal or prohibited activities. When shipping with us, you must provide accurate information about your package and its contents."
+    },
+    "liability": {
+      "title": "Limitation of Liability",
+      "content": "Our liability is limited to the amount paid for the shipping service. We are not liable for any indirect, incidental, or consequential damages arising from the use of our services."
+    },
+    "insurance": {
+      "title": "Package Insurance",
+      "content": "We offer optional insurance for valuable packages. The coverage and terms are outlined in our insurance policy document. Claims must be filed within 30 days of delivery."
+    },
+    "forceMajeure": {
+      "title": "Force Majeure",
+      "content": "We shall not be liable for any delays or failures in service due to circumstances beyond our reasonable control, including but not limited to natural disasters, government actions, or other unforeseeable events."
+    },
+    "governingLaw": {
+      "title": "Governing Law",
+      "content": "These terms shall be governed by and construed in accordance with the laws of the jurisdiction where our company is registered."
+    }
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "subtitle": "How we collect, use, and protect your information",
+    "introduction": {
+      "title": "Introduction",
+      "content": "Your privacy is important to us. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website and use our courier services."
+    },
+    "informationCollection": {
+      "title": "Information We Collect",
+      "content": "We may collect information about you in various ways when you use our services:\n\n- Personal identification information (name, email address, phone number, address)\n- Shipping and delivery information (recipient details, package descriptions)\n- Payment information (processed securely through third-party providers)\n- Usage data and cookies for website functionality and analytics"
+    },
+    "informationUsage": {
+      "title": "How We Use Your Information",
+      "content": "We use the information we collect to:\n\n- Process and track your shipments\n- Communicate with you about your orders\n- Improve our services and website functionality\n- Comply with legal obligations"
+    },
+    "dataSecurity": {
+      "title": "Data Security",
+      "content": "We implement appropriate security measures to protect your personal information against unauthorized access, alteration, disclosure, or destruction. All data is encrypted during transmission and stored securely."
+    },
+    "userRights": {
+      "title": "Your Rights",
+      "content": "You have the right to access, update, or delete your personal information. You can contact us at any time to exercise these rights. We will respond to your requests within 30 days."
+    },
+    "policyChanges": {
+      "title": "Changes to This Policy",
+      "content": "We may update this privacy policy from time to time. We will notify you of any changes by posting the new policy on this page and updating the effective date."
+    }
+  },
+  "support": {
+    "title": "Support Center",
+    "subtitle": "Get help with your shipping needs",
+    "contactMethods": {
+      "title": "Contact Methods",
+      "email": {
+        "title": "Email Support",
+        "description": "Send us an email and we'll respond within 24 hours",
+        "address": "support@jingoexpress.com"
+      },
+      "phone": {
+        "title": "Phone Support",
+        "description": "Call us during business hours",
+        "number": "+1 (800) 123-4567",
+        "hours": "Mon-Fri: 8AM-6PM EST"
+      },
+      "chat": {
+        "title": "Live Chat",
+        "description": "Chat with our support team in real-time"
+      }
+    },
+    "helpTopics": {
+      "title": "Help Topics",
+      "shipping": {
+        "title": "Shipping Issues",
+        "description": "Problems with sending or receiving packages"
+      },
+      "tracking": {
+        "title": "Tracking Problems",
+        "description": "Issues with tracking your shipment"
+      },
+      "billing": {
+        "title": "Billing Questions",
+        "description": "Questions about payments and invoices"
+      },
+      "account": {
+        "title": "Account Management",
+        "description": "Issues with your account or profile"
+      }
+    },
+    "selfHelp": {
+      "title": "Self-Help Resources",
+      "faqLink": "Browse our FAQ section",
+      "knowledgeBase": "Knowledge Base",
+      "videoTutorials": "Video Tutorials"
+    }
+  },
+  "auth": {
+    "login": {
+       "kicker": "Welcome Back!",
+       "description": "Please sign in to manage your courier deliveries and track packages.",
+      "title": "Sign In to Your Account",
+      "subtitle": "Welcome back! Please sign in to continue",
+      "email": "Email Address",
+      "password": "Password",
+      "rememberMe": "Remember me",
+      "forgotPassword": "Forgot Password?",
+      "signIn": "Sign In",
+      "noAccount": "Don't have an account?",
+      "signUpNow": "Sign up now",
+      "signInGoogle": "Continue with Google",
+      "signInFacebook": "Continue with Facebook",
+      "invalidCredentials": "Invalid email or password",
+      "genericError": "Something went wrong. Please try again.",
+      "emailPlaceholder": "you@example.com",
+      "passwordPlaceholder": "••••••••",
+      "loading": "Signing in...",
+      "emailRequired": "Email is required",
+      "passwordRequired": "Password is required",
+      "invalidEmail": "Please enter a valid email address",
+      "passwordMinLength": "Password must be at least 6 characters",
+      "accountLocked": "Your account has been locked due to multiple failed attempts. Please try again later.",
+      "sessionExpired": "Your session has expired. Please log in again.",
+      "twoFactorRequired": "Two-factor authentication required for this account."
+    },
+    "register": {
+      "title": "Create Your Account",
+      "subtitle": "Join us today and start shipping with ease",
+      "name": "Full Name",
+      "email": "Email Address",
+      "password": "Password",
+      "confirmPassword": "Confirm Password",
+      "createAccount": "Create Account",
+      "alreadyAccount": "Already have an account?",
+      "signIn": "Sign in",
+      "passwordMismatch": "Passwords do not match",
+      "passwordMinLength": "Password must be at least 6 characters",
+      "nameRequired": "Name is required",
+      "emailRequired": "Email is required",
+      "passwordRequired": "Password is required",
+      "invalidEmail": "Please enter a valid email address",
+      "accountCreated": "Account created successfully! Please check your email to verify your account.",
+      "verificationRequired": "Account verification required. Please check your email for verification instructions."
+    },
+    "forgotPassword": {
+      "title": "Reset Your Password",
+      "subtitle": "Enter your email to receive a reset link",
+      "email": "Email Address",
+      "sendReset": "Send Reset Link",
+      "backToLogin": "Back to Login",
+      "emailSent": "Password reset link sent to your email. Please check your inbox.",
+      "invalidEmail": "Please enter a valid email address",
+      "emailRequired": "Email is required"
+    },
+    "resetPassword": {
+      "title": "Set New Password",
+      "subtitle": "Create a new password for your account",
+      "password": "New Password",
+      "confirmPassword": "Confirm New Password",
+      "updatePassword": "Update Password",
+      "passwordUpdated": "Password updated successfully!",
+      "passwordMismatch": "Passwords do not match",
+      "passwordMinLength": "Password must be at least 6 characters",
+      "passwordRequired": "New password is required"
+    }
+  },
+  "payment": {
+    "title": "Payment Information",
+    "subtitle": "Complete your payment to finalize the order",
+    "cardNumber": "Card Number",
+    "expiryDate": "Expiry Date",
+    "cvv": "CVV",
+    "cardholderName": "Cardholder Name",
+    "billingAddress": "Billing Address",
+    "processPayment": "Process Payment",
+    "totalAmount": "Total Amount",
+    "success": "Payment Successful!",
+    "failure": "Payment Failed",
+    "cardNumberInvalid": "Please enter a valid card number",
+    "expiryDateInvalid": "Please enter a valid expiry date",
+    "cvvInvalid": "Please enter a valid CVV",
+    "paymentProcessing": "Processing payment...",
+    "paymentMethod": "Payment Method",
+    "creditCard": "Credit Card",
+    "debitCard": "Debit Card",
+    "paypal": "PayPal",
+    "bankTransfer": "Bank Transfer"
+  },
+  "settings": {
+    "title": "Account Settings",
+    "general": "General Settings",
+    "security": "Security Settings",
+    "notifications": "Notification Preferences",
+    "billing": "Billing Information",
+    "integrations": "Third-Party Integrations",
+    "save": "Save Settings",
+    "cancel": "Cancel",
+    "profileUpdated": "Profile updated successfully",
+    "passwordChanged": "Password changed successfully",
+    "preferencesSaved": "Preferences saved successfully",
+    "currentPassword": "Current Password",
+    "newPassword": "New Password",
+    "confirmNewPassword": "Confirm New Password"
+  },
+  "validation": {
+    "required": "This field is required",
+    "email": "Please enter a valid email address",
+    "minLength": "Must be at least {min} characters long",
+    "maxLength": "Must be no more than {max} characters long",
+    "passwordMatch": "Passwords do not match",
+    "positiveNumber": "Must be a positive number",
+    "invalidTracking": "Invalid tracking number format",
+    "phone": "Please enter a valid phone number",
+    "url": "Please enter a valid URL",
+    "zipCode": "Please enter a valid zip code"
+  },
+  "error": {
+    "notFound": "Page not found",
+    "serverError": "Server error occurred",
+    "unauthorized": "Unauthorized access",
+    "forbidden": "Access forbidden",
+    "retry": "Retry",
+    "goHome": "Go Home",
+    "tryAgain": "Try Again",
+    "contactSupport": "Contact Support"
+  }
+}

@@ -1,0 +1,590 @@
+{
+  "common": {
+    "email": "E-Mail",
+    "emailPlaceholder": "du@beispiel.de",
+    "password": "Passwort",
+    "passwordPlaceholder": "••••••••",
+    "signIn": "Anmelden",
+    "signUp": "Registrieren",
+    "loading": "Wird geladen...",
+    "noAccount": "Noch kein Konto?",
+    "forgotPassword": "Passwort vergessen?",
+    "login": {
+      "kicker": "Anmelden",
+      "title": "Willkommen zurück",
+      "subtitle": "Melden Sie sich an, um fortzufahren",
+      "description": "Geben Sie Ihre Zugangsdaten ein, um auf Ihr Konto zuzugreifen"
+    }
+  },
+  "Navbar": {
+    "home": "Startseite",
+    "about": "Über uns",
+    "services": "Dienstleistungen",
+    "pricing": "Preise",
+    "track": "Sendung verfolgen",
+    "contact": "Kontakt",
+    "login": "Anmelden",
+    "signup": "Registrieren",
+    "dashboard": "Dashboard",
+    "logout": "Abmelden",
+    "support": "Support",
+    "faq": "FAQ",
+    "blog": "Blog"
+  },
+  "Footer": {
+    "copyright": "© {year} JINGO EXPRESS DELIVERY",
+    "about": "Über",
+    "quickLinks": "Schnell-Links",
+    "contact": "Kontaktieren Sie uns",
+    "followUs": "Folgen Sie uns",
+    "allRightsReserved": "Alle Rechte vorbehalten",
+    "privacyPolicy": "Datenschutzerklärung",
+    "termsOfService": "Nutzungsbedingungen"
+  },
+  "hero": {
+    "title": "Schnelle und zuverlässige Logistiklösungen",
+    "subtitle": "Ihr vertrauenswürdiger Partner für weltweiten Versand und Zustellung",
+    "trackPlaceholder": "Tracking-Nummer eingeben",
+    "trackButton": "Jetzt verfolgen",
+    "getQuote": "Angebot einholen",
+    "learnMore": "Mehr erfahren"
+  },
+  "tracking": {
+    "title": "Ihre Sendung verfolgen",
+    "trackingNumber": "Tracking-Nummer",
+    "status": "Status",
+    "location": "Aktueller Standort",
+    "estimatedDelivery": "Voraussichtliches Lieferdatum",
+    "history": "Verlauf",
+    "noResults": "Keine Sendung mit dieser Nummer gefunden",
+    "enterTracking": "Bitte geben Sie eine Tracking-Nummer ein",
+    "lastUpdated": "Zuletzt aktualisiert",
+    "shipmentDetails": "Sendungsdetails",
+    "trackingUpdated": "Tracking-Informationen aktualisiert",
+    "placeholder": "Tracking-Nummer eingeben",
+    "track": "Sendung verfolgen",
+    "currentLocation": "Aktueller Standort"
+  },
+  "admin": {
+    "dashboard": "Admin-Dashboard",
+    "orders": "Bestellungen verwalten",
+    "users": "Benutzer verwalten",
+    "tracking": "Tracking verwalten",
+    "branding": "Branding",
+    "analytics": "Analytik",
+    "settings": "Admin-Einstellungen",
+    "reports": "Berichte",
+    "logs": "Systemprotokolle",
+    "roles": "Benutzerrollen",
+    "permissions": "Berechtigungen"
+  },
+  "order": {
+    "placeOrder": "Bestellung aufgeben",
+    "senderInfo": "Absenderinformationen",
+    "recipientInfo": "Empfängerinformationen",
+    "packageDetails": "Paketdetails",
+    "deliveryType": "Lieferart",
+    "standard": "Standard",
+    "express": "Express",
+    "overnight": "Über Nacht",
+    "submit": "Bestellung absenden",
+    "cancel": "Abbrechen",
+    "pending": "Ausstehend",
+    "inTransit": "Unterwegs",
+    "delivered": "Zugestellt",
+    "cancelled": "Storniert",
+    "trackingNumber": "Tracking-Nummer",
+    "weight": "Gewicht",
+    "dimensions": "Abmessungen",
+    "fragile": "Zerbrechlich",
+    "insurance": "Versicherung",
+    "paymentMethod": "Zahlungsmethode",
+    "orderSummary": "Bestellübersicht",
+    "cashOnDelivery": "Nachnahme",
+    "paidOnline": "Online bezahlt",
+    "create": {
+      "title": "Neue Bestellung erstellen",
+      "senderInfo": "Absenderinformationen",
+      "recipientInfo": "Empfängerinformationen",
+      "packageDetails": "Paketdetails",
+      "deliveryOptions": "Lieferoptionen",
+      "reviewOrder": "Bestellung überprüfen",
+      "continue": "Weiter",
+      "placeOrder": "Bestellung aufgeben",
+      "back": "Zurück",
+      "weight": "Paketgewicht (kg)",
+      "dimensions": "Abmessungen (cm)",
+      "length": "Länge",
+      "width": "Breite",
+      "height": "Höhe",
+      "description": "Paketbeschreibung",
+      "deliveryType": "Lieferart",
+      "standard": "Standard",
+      "express": "Express",
+      "overnight": "Über Nacht",
+      "fragile": "Zerbrechlicher Artikel",
+      "insurance": "Versicherung hinzufügen",
+      "paymentMethod": "Zahlungsmethode",
+      "payOnline": "Online bezahlen",
+      "cashOnDelivery": "Nachnahme"
+    }
+  },
+  "chat": {
+    "title": "Kunden-Support",
+    "selectOrder": "Wählen Sie eine Bestellung zur Diskussion",
+    "typeMessage": "Geben Sie Ihre Nachricht ein...",
+    "send": "Senden",
+    "admin": "Administrator",
+    "you": "Sie",
+    "chatHistory": "Chat-Verlauf",
+    "noMessages": "Noch keine Nachrichten",
+    "newMessage": "Neue Nachricht",
+    "messagePlaceholder": "Geben Sie hier Ihre Nachricht ein...",
+    "reply": "Antworten",
+    "closeChat": "Chat schließen",
+    "endChat": "Chat beenden"
+  },
+  "contact": {
+    "title": "Kontaktieren Sie uns",
+    "subtitle": "Haben Sie eine Frage? Wir helfen Ihnen gerne weiter.",
+    "formTitle": "Senden Sie uns eine Nachricht",
+    "formDesc": "Wir antworten in der Regel innerhalb von 24 Stunden.",
+    "name": "Name",
+    "namePlaceholder": "Ihr vollständiger Name",
+    "email": "E-Mail",
+    "emailPlaceholder": "du@beispiel.de",
+    "message": "Nachricht",
+    "messagePlaceholder": "Erzählen Sie uns von Ihrem Anliegen",
+    "send": "Nachricht senden",
+    "sending": "Wird gesendet...",
+    "successMsg": "Ihre Nachricht wurde erfolgreich gesendet",
+    "errorMsg": "Fehler beim Senden der Nachricht. Bitte versuchen Sie es erneut",
+    "phone": "Telefonnummer",
+    "subject": "Betreff",
+    "clear": "Löschen",
+    "sendAnother": "Eine weitere Nachricht senden",
+    "officeTitle": "Unser Büro",
+    "officeAddress": "123 Logistik-Allee, Suite 400\nStadt, Land",
+    "phoneLabel": "Telefon:",
+    "emailLabel": "E-Mail:",
+    "hoursLabel": "Geschäftszeiten:",
+    "officeImgAlt": "Bürogebäude",
+    "getStartedTitle": "Bereit zum Versenden?",
+    "getStartedDesc": "Erstellen Sie ein Konto oder holen Sie ein Angebot für Ihre Sendung ein. Unser Team hilft Ihnen bei der besten Auswahl.",
+    "trackButton": "Sendung verfolgen"
+  },
+  "pricing": {
+    "title": "Preispläne",
+    "subtitle": "Wählen Sie den Plan, der Ihren Anforderungen entspricht",
+    "basic": {
+      "name": "Basis",
+      "description": "Perfekt für Einzelpersonen",
+      "features": [
+        "Bis zu 5 Sendungen pro Monat",
+        "Standard-Lieferung",
+        "E-Mail-Support"
+      ]
+    },
+    "standard": {
+      "name": "Standard",
+      "description": "Ideal für kleine Unternehmen",
+      "features": [
+        "Bis zu 20 Sendungen pro Monat",
+        "Express-Lieferung",
+        "Priorisierter E-Mail-Support",
+        "Echtzeit-Tracking"
+      ]
+    },
+    "premium": {
+      "name": "Premium",
+      "description": "Am besten für Großunternehmen",
+      "features": [
+        "Unbegrenzte Sendungen",
+        "Über-Nacht-Lieferung",
+        "24/7 Telefon-Support",
+        "Dedizierter Account Manager",
+        "Benutzerdefinierte Integrationen"
+      ]
+    },
+    "loading": "Wird geladen...",
+    "popular": "Am beliebtesten",
+    "selected": "Ausgewählt",
+    "select": "Plan auswählen",
+    "getStarted": "Jetzt starten",
+    "faq": {
+      "title": "Häufig gestellte Fragen (FAQ)",
+      "q1": {
+        "question": "Kann ich meinen Plan jederzeit ändern?",
+        "answer": "Ja, Sie können jederzeit ein Upgrade oder Downgrade Ihres Plans durchführen. Änderungen treten sofort in Kraft."
+      },
+      "q2": {
+        "question": "Gibt es eine kostenlose Testversion?",
+        "answer": "Ja, wir bieten eine 14-tägige kostenlose Testversion für alle Pläne an. Es ist keine Kreditkarte erforderlich."
+      },
+      "q3": {
+        "question": "Welche Zahlungsmethoden werden akzeptiert?",
+        "answer": "Wir akzeptieren alle gängigen Kreditkarten, PayPal und Banküberweisungen für Jahrespläne."
+      }
+    }
+  },
+  "notifications": {
+    "newOrder": "Neue Bestellung eingegangen",
+    "orderUpdated": "Bestellstatus aktualisiert",
+    "messageReceived": "Sie haben eine neue Nachricht",
+    "shipmentDelivered": "Sendung erfolgreich zugestellt",
+    "shipmentDelayed": "Sendung verspätet",
+    "errorOccurred": "Ein Fehler ist aufgetreten",
+    "systemAlert": "System-Warnung",
+    "orderCreated": "Bestellung erfolgreich erstellt",
+    "paymentProcessed": "Zahlung erfolgreich verarbeitet"
+  },
+  "modals": {
+    "confirmDeleteTitle": "Sind Sie sicher?",
+    "confirmDeleteMessage": "Diese Aktion kann nicht rückgängig gemacht werden.",
+    "ok": "OK",
+    "cancel": "Abbrechen",
+    "close": "Schließen",
+    "proceed": "Fortfahren",
+    "discardChanges": "Änderungen verwerfen",
+    "confirmAction": "Aktion bestätigen",
+    "warning": "Warnung"
+  },
+  "errors": {
+    "requiredField": "Dieses Feld ist erforderlich",
+    "invalidEmail": "Bitte geben Sie eine gültige E-Mail-Adresse ein",
+    "minLength": "Eingabe ist zu kurz",
+    "maxLength": "Eingabe ist zu lang",
+    "networkError": "Netzwerkfehler. Bitte versuchen Sie es erneut",
+    "unknownError": "Ein unbekannter Fehler ist aufgetreten",
+    "invalidTrackingNumber": "Ungültige Tracking-Nummer",
+    "permissionDenied": "Berechtigung verweigert",
+    "notFound": "Element nicht gefunden",
+    "paymentFailed": "Zahlung fehlgeschlagen. Bitte versuchen Sie es erneut"
+  },
+  "dashboard": {
+    "overview": {
+      "title": "Dashboard-Übersicht",
+      "totalOrders": "Gesamtbestellungen",
+      "pendingOrders": "Ausstehende Bestellungen",
+      "inTransit": "Unterwegs",
+      "delivered": "Zugestellt",
+      "recentActivity": "Letzte Aktivitäten",
+      "viewAll": "Alle anzeigen"
+    },
+    "orders": {
+      "title": "Meine Bestellungen",
+      "trackingNumber": "Tracking-Nummer",
+      "status": "Status",
+      "date": "Datum",
+      "amount": "Betrag",
+      "actions": "Aktionen",
+      "viewDetails": "Details anzeigen",
+      "noOrders": "Keine Bestellungen gefunden",
+      "track": "Verfolgen"
+    },
+    "profile": {
+      "title": "Profileinstellungen",
+      "personalInfo": "Persönliche Informationen",
+      "updateProfile": "Profil aktualisieren",
+      "changePassword": "Passwort ändern",
+      "notifications": "Benachrichtigungen",
+      "preferences": "Präferenzen",
+      "saveChanges": "Änderungen speichern"
+    },
+    "settings": "Einstellungen",
+    "support": "Support",
+    "totalOrders": "Gesamtbestellungen",
+    "successful": "Erfolgreich",
+    "cancelled": "Storniert",
+    "totalSpent": "Gesamtausgaben",
+    "quickActions": "Schnell-Aktionen",
+    "deliveredOrders": "Zugestellte Bestellungen",
+    "viewDetails": "Details anzeigen",
+    "manageAccount": "Konto verwalten"
+  },
+  "about": {
+    "title": "Über uns",
+    "subtitle": "Wegweisend in der globalen Logistik",
+    "description": "Wir bieten umfassende Versand- und Logistiklösungen weltweit mit Fokus auf Geschwindigkeit, Zuverlässigkeit und Kundenzufriedenheit.",
+    "mission": "Unsere Mission ist es, Spitzenleistungen in der Logistik zu erbringen.",
+    "missionText": "Wir sind bestrebt, die schnellsten und zuverlässigsten Versandlösungen anzubieten und Unternehmen sowie Privatpersonen weltweit mit unübertroffener Servicequalität zu verbinden.",
+    "vision": "Unsere Vision ist es, der weltweit vertrauenswürdigste Versandpartner zu sein.",
+    "visionText": "Wir stellen uns eine Welt vor, in der Entfernung kein Hindernis für den Handel darstellt, mit nahtlosen Logistiklösungen, die jeden Winkel der Welt verbinden.",
+    "valuesTitle": "Unsere Grundwerte",
+    "valueGlobal": "Globale Reichweite",
+    "valueGlobalDesc": "Weltweite Verbindung von Unternehmen mit zuverlässigen Versandlösungen.",
+    "valueReliability": "Zuverlässigkeit",
+    "valueReliabilityDesc": "Konsistenter, verlässlicher Service, auf den Sie sich verlassen können.",
+    "valueSecurity": "Sicherheit",
+    "valueSecurityDesc": "Gewährleistung, dass Ihre Pakete sicher und geschützt ankommen.",
+    "valueExcellence": "Exzellenz",
+    "valueExcellenceDesc": "Wir verpflichten uns, Service von höchster Qualität zu liefern.",
+    "statsTitle": "Unsere Wirkung",
+    "statClients": "Zufriedene Kunden",
+    "statShipments": "Zugestellte Sendungen",
+    "statCountries": "Bediente Länder"
+  },
+  "services": {
+    "title": "Unsere Dienstleistungen",
+    "description": "Entdecken Sie unser umfassendes Angebot an Logistikdienstleistungen, die auf Ihre Versand- und Lieferanforderungen zugeschnitten sind. Von Luftfracht bis zum Zollsupport bieten wir End-to-End-Lösungen für Ihr Geschäft.",
+    "airFreight": "Luftfracht",
+    "airFreightDesc": "Schnelle internationale Luftfrachtdienste",
+    "oceanFreight": "Seefracht",
+    "oceanFreightDesc": "Kostengünstige Seefrachtlösungen",
+    "landTransport": "Landtransport",
+    "landTransportDesc": "Zuverlässiger Transport auf dem Landweg",
+    "cargoStorage": "Frachtlagerung",
+    "cargoStorageDesc": "Sichere Lagereinrichtungen",
+    "expressDelivery": "Express-Zustellung",
+    "expressDeliveryDesc": "Priorisierte Abwicklung für dringende Sendungen",
+    "customsSupport": "Zoll-Support",
+    "customsSupportDesc": "Unterstützung bei Import-/Exportbestimmungen"
+  },
+  "faq": {
+    "title": "Häufig gestellte Fragen (FAQ)",
+    "subtitle": "Finden Sie Antworten auf häufige Fragen zu unseren Dienstleistungen",
+    "shipping": {
+      "title": "Versand und Zustellung",
+      "q1": {
+        "question": "Wie lange dauert die Zustellung?",
+        "answer": "Die Lieferzeiten variieren je nach gewählter Versandoption und Zielort. Standardversand dauert in der Regel 3-7 Werktage, Expressversand 1-3 Werktage und Über-Nacht-Lieferung erfolgt am nächsten Werktag."
+      },
+      "q2": {
+        "question": "Welche Versandoptionen bieten Sie an?",
+        "answer": "Wir bieten Standard-, Express- und Über-Nacht-Versandoptionen an. Details zu jedem Service finden Sie auf unserer Serviceseite."
+      },
+      "q3": {
+        "question": "Versenden Sie international?",
+        "answer": "Ja, wir bieten internationalen Versand in zahlreiche Länder an. Die Laufzeiten und Kosten für den internationalen Versand variieren je nach Zielort."
+      },
+      "q4": {
+        "question": "Welche Artikel kann ich nicht versenden?",
+        "answer": "Wir können keine Gefahrstoffe, verderbliche Waren oder gesetzlich verbotene Artikel versenden. Bitte kontaktieren Sie uns, wenn Sie sich bei den Versandbeschränkungen für bestimmte Artikel unsicher sind."
+      }
+    },
+    "tracking": {
+      "title": "Verfolgung und Zustellung",
+      "q1": {
+        "question": "Wie verfolge ich meine Sendung?",
+        "answer": "Sie können Ihre Sendung verfolgen, indem Sie die Tracking-Nummer auf unserer Tracking-Seite oder über den Tracking-Bereich auf unserer Website eingeben."
+      },
+      "q2": {
+        "question": "Was passiert, wenn mein Paket verloren geht oder beschädigt wird?",
+        "answer": "Wenn Ihr Paket verloren geht oder beschädigt wird, wenden Sie sich bitte umgehend an unseren Kundensupport. Wir werden mit Ihnen zusammenarbeiten, um das Problem gemäß unseren Allgemeinen Geschäftsbedingungen zu lösen."
+      },
+      "q3": {
+        "question": "Kann ich die Lieferadresse nach dem Versand ändern?",
+        "answer": "Sobald sich das Paket im Transit befindet, ist eine Adressänderung möglicherweise nicht immer möglich. Bitte kontaktieren Sie sofort unser Support-Team, wenn Sie die Lieferadresse ändern müssen."
+      }
+    },
+    "payment": {
+      "title": "Zahlung und Rechnungsstellung",
+      "q1": {
+        "question": "Welche Zahlungsmethoden akzeptieren Sie?",
+        "answer": "Wir akzeptieren alle gängigen Kreditkarten, PayPal und Banküberweisungen für Jahrespläne."
+      },
+      "q2": {
+        "question": "Bieten Sie eine Paketversicherung an?",
+        "answer": "Ja, wir bieten eine optionale Versicherung für wertvolle Pakete an. Die Versicherung kann während des Versandprozesses hinzugefügt werden."
+      },
+      "q3": {
+        "question": "Kann ich eine Sendung stornieren?",
+        "answer": "Sie können eine Sendung stornieren, bevor sie abgeholt oder bearbeitet wurde. Sobald sich das Paket im Transit befindet, ist eine Stornierung nicht mehr möglich, Sie können jedoch je nach Service möglicherweise eine Rücksendung beantragen."
+      }
+    },
+    "general": {
+      "title": "Allgemeine Fragen",
+      "q1": {
+        "question": "Wie kontaktiere ich den Kundensupport?",
+        "answer": "Sie können unser Kundensupport-Team über unsere Kontaktseite, per E-Mail oder telefonisch während der Geschäftszeiten erreichen."
+      },
+      "q2": {
+        "question": "Was sind Ihre Geschäftszeiten?",
+        "answer": "Wir sind von Montag bis Freitag von 8:00 bis 18:00 Uhr EST geöffnet. Unsere Online-Dienste sind rund um die Uhr verfügbar."
+      }
+    }
+  },
+  "terms": {
+    "title": "Nutzungsbedingungen",
+    "subtitle": "Die rechtlichen Bedingungen für die Nutzung unserer Dienste",
+    "introduction": {
+      "title": "Einführung",
+      "content": "Diese Nutzungsbedingungen regeln Ihre Nutzung unserer Kurierdienste. Durch den Zugriff auf und die Nutzung unserer Dienste akzeptieren Sie diese Bedingungen und stimmen zu, an sie gebunden zu sein. Wenn Sie diesen Bedingungen nicht zustimmen, dürfen Sie unsere Dienste nicht nutzen."
+    },
+    "services": {
+      "title": "Nutzung der Dienste",
+      "content": "Unsere Kurierdienste werden nur für rechtmäßige Zwecke bereitgestellt. Sie stimmen zu, unsere Dienste nicht für illegale oder verbotene Aktivitäten zu nutzen. Beim Versand mit uns müssen Sie genaue Informationen über das Paket und seinen Inhalt angeben."
+    },
+    "liability": {
+      "title": "Haftungsbeschränkung",
+      "content": "Unsere Haftung ist auf den für den Versanddienst gezahlten Betrag beschränkt. Wir haften nicht für indirekte, zufällige oder Folgeschäden, die sich aus der Nutzung unserer Dienste ergeben."
+    },
+    "insurance": {
+      "title": "Paketversicherung",
+      "content": "Wir bieten eine optionale Versicherung für wertvolle Pakete an. Deckung und Bedingungen sind in unserer Versicherungspolice festgelegt. Ansprüche müssen innerhalb von 30 Tagen nach Zustellung geltend gemacht werden."
+    },
+    "forceMajeure": {
+      "title": "Höhere Gewalt",
+      "content": "Wir haften nicht für Verzögerungen oder Ausfälle bei der Leistungserbringung aufgrund von Umständen, die außerhalb unserer zumutbaren Kontrolle liegen, einschließlich, aber nicht beschränkt auf Naturkatastrophen, behördliche Maßnahmen oder andere unvorhergesehene Ereignisse."
+    },
+    "governingLaw": {
+      "title": "Geltendes Recht",
+      "content": "Diese Bedingungen unterliegen den Gesetzen der Gerichtsbarkeit, in der unser Unternehmen registriert ist, und werden entsprechend ausgelegt."
+    }
+  },
+  "privacy": {
+    "title": "Datenschutzerklärung",
+    "subtitle": "Wie wir Ihre Informationen sammeln, verwenden und schützen",
+    "introduction": {
+      "title": "Einführung",
+      "content": "Ihre Privatsphäre ist uns wichtig. Diese Datenschutzerklärung erklärt, wie wir Ihre Informationen sammeln, verwenden, offenlegen und schützen, wenn Sie unsere Website besuchen und unsere Kurierdienste nutzen."
+    },
+    "informationCollection": {
+      "title": "Informationen, die wir sammeln",
+      "content": "Wir erfassen möglicherweise Informationen über Sie auf verschiedene Weise, wenn Sie unsere Dienste nutzen:\n\n- Persönlich identifizierbare Informationen (Name, E-Mail-Adresse, Telefonnummer, Adresse)\n- Versand- und Lieferinformationen (Empfängerdetails, Paketbeschreibungen)\n- Zahlungsinformationen (werden sicher über Drittanbieter verarbeitet)\n- Nutzungsdaten und Cookies für Website-Funktionalität und Analysen"
+    },
+    "informationUsage": {
+      "title": "Wie wir Ihre Informationen verwenden",
+      "content": "Wir verwenden die von uns gesammelten Informationen, um:\n\n- Ihre Sendungen zu verarbeiten und zu verfolgen\n- Mit Ihnen über Ihre Bestellungen zu kommunizieren\n- Unsere Dienste und Website-Funktionalität zu verbessern\n- Gesetzliche Verpflichtungen einzuhalten"
+    },
+    "dataSecurity": {
+      "title": "Datensicherheit",
+      "content": "Wir treffen angemessene Sicherheitsvorkehrungen, um Ihre persönlichen Daten vor unbefugtem Zugriff, Änderung, Offenlegung oder Zerstörung zu schützen. Alle Daten werden während der Übertragung verschlüsselt und sicher gespeichert."
+    },
+    "userRights": {
+      "title": "Ihre Rechte",
+      "content": "Sie haben das Recht, auf Ihre persönlichen Daten zuzugreifen, diese zu aktualisieren oder zu löschen. Sie können uns jederzeit kontaktieren, um diese Rechte auszuüben. Wir werden Ihre Anfragen innerhalb von 30 Tagen beantworten."
+    },
+    "policyChanges": {
+      "title": "Änderungen dieser Richtlinie",
+      "content": "Wir können diese Datenschutzerklärung von Zeit zu Zeit aktualisieren. Wir werden Sie über alle Änderungen informieren, indem wir die neue Richtlinie auf dieser Seite veröffentlichen und das Gültigkeitsdatum aktualisieren."
+    }
+  },
+  "support": {
+    "title": "Support-Center",
+    "subtitle": "Holen Sie sich Hilfe für Ihre Versandanforderungen",
+    "contactMethods": {
+      "title": "Kontaktmethoden",
+      "email": {
+        "title": "E-Mail-Support",
+        "description": "Senden Sie uns eine E-Mail und wir antworten innerhalb von 24 Stunden",
+        "address": "support@jingoexpress.com"
+      },
+      "phone": {
+        "title": "Telefon-Support",
+        "description": "Rufen Sie uns während der Geschäftszeiten an",
+        "number": "+1 (800) 123-4567",
+        "hours": "Mo - Fr: 8:00 - 18:00 Uhr EST"
+      },
+      "chat": {
+        "title": "Live-Chat",
+        "description": "Sprechen Sie in Echtzeit mit unserem Support-Team"
+      }
+    },
+    "helpTopics": {
+      "title": "Hilfethemen",
+      "shipping": {
+        "title": "Versandprobleme",
+        "description": "Probleme beim Senden oder Empfangen von Paketen"
+      },
+      "tracking": {
+        "title": "Tracking-Probleme",
+        "description": "Schwierigkeiten beim Verfolgen Ihrer Sendung"
+      },
+      "billing": {
+        "title": "Abrechnungsfragen",
+        "description": "Fragen zu Zahlungen und Rechnungen"
+      },
+      "account": {
+        "title": "Kontoverwaltung",
+        "description": "Probleme mit Ihrem Konto oder Profil"
+      }
+    },
+    "selfHelp": {
+      "title": "Selbsthilfe-Ressourcen",
+      "faqLink": "FAQ-Bereich durchsuchen",
+      "knowledgeBase": "Wissensdatenbank",
+      "videoTutorials": "Video-Tutorials"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "In Ihr Konto einloggen",
+      "subtitle": "Willkommen zurück! Bitte melden Sie sich an, um fortzufahren",
+      "email": "E-Mail-Adresse",
+      "password": "Passwort",
+      "rememberMe": "Angemeldet bleiben",
+      "forgotPassword": "Passwort vergessen?",
+      "signIn": "Anmelden",
+      "noAccount": "Noch kein Konto?",
+      "signUpNow": "Jetzt registrieren",
+      "signInGoogle": "Mit Google anmelden",
+      "signInFacebook": "Mit Facebook anmelden"
+    },
+    "register": {
+      "title": "Ihr Konto erstellen",
+      "subtitle": "Treten Sie uns noch heute bei und versenden Sie mit Leichtigkeit",
+      "name": "Vollständiger Name",
+      "email": "E-Mail-Adresse",
+      "password": "Passwort",
+      "confirmPassword": "Passwort bestätigen",
+      "createAccount": "Konto erstellen",
+      "alreadyAccount": "Haben Sie bereits ein Konto?",
+      "signIn": "Anmelden"
+    },
+    "forgotPassword": {
+      "title": "Ihr Passwort zurücksetzen",
+      "subtitle": "Geben Sie Ihre E-Mail-Adresse ein, um einen Reset-Link zu erhalten",
+      "email": "E-Mail-Adresse",
+      "sendReset": "Reset-Link senden",
+      "backToLogin": "Zurück zur Anmeldung"
+    },
+    "resetPassword": {
+      "title": "Neues Passwort festlegen",
+      "subtitle": "Erstellen Sie ein neues Passwort für Ihr Konto",
+      "password": "Neues Passwort",
+      "confirmPassword": "Neues Passwort bestätigen",
+      "updatePassword": "Passwort aktualisieren"
+    }
+  },
+  "payment": {
+    "title": "Zahlungsinformationen",
+    "subtitle": "Schließen Sie die Zahlung ab, um die Bestellung abzuschließen",
+    "cardNumber": "Kartennummer",
+    "expiryDate": "Ablaufdatum",
+    "cvv": "CVV-Code",
+    "cardholderName": "Karteninhaber",
+    "billingAddress": "Rechnungsadresse",
+    "processPayment": "Zahlung verarbeiten",
+    "totalAmount": "Gesamtbetrag",
+    "success": "Zahlung erfolgreich!",
+    "failure": "Zahlung fehlgeschlagen"
+  },
+  "settings": {
+    "title": "Kontoeinstellungen",
+    "general": "Allgemeine Einstellungen",
+    "security": "Sicherheitseinstellungen",
+    "notifications": "Benachrichtigungseinstellungen",
+    "billing": "Rechnungsinformationen",
+    "integrations": "Integrationen von Drittanbietern",
+    "save": "Einstellungen speichern",
+    "cancel": "Abbrechen"
+  },
+  "validation": {
+    "required": "Dieses Feld ist erforderlich",
+    "email": "Bitte geben Sie eine gültige E-Mail-Adresse ein",
+    "minLength": "Muss mindestens {min} Zeichen lang sein",
+    "maxLength": "Darf maximal {max} Zeichen lang sein",
+    "passwordMatch": "Passwörter stimmen nicht überein",
+    "positiveNumber": "Muss eine positive Zahl sein",
+    "invalidTracking": "Ungültiges Format der Tracking-Nummer"
+  },
+  "error": {
+    "notFound": "Seite nicht gefunden",
+    "serverError": "Serverfehler aufgetreten",
+    "unauthorized": "Unbefugter Zugriff",
+    "forbidden": "Zugriff verboten",
+    "retry": "Erneut versuchen",
+    "goHome": "Zur Startseite gehen"
+  }
+}

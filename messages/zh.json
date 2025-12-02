@@ -1,0 +1,590 @@
+{
+  "common": {
+    "email": "电子邮件",
+    "emailPlaceholder": "你的@示例.com",
+    "password": "密码",
+    "passwordPlaceholder": "••••••••",
+    "signIn": "登录",
+    "signUp": "注册",
+    "loading": "加载中...",
+    "noAccount": "还没有账户？",
+    "forgotPassword": "忘记密码？",
+    "login": {
+      "kicker": "登录",
+      "title": "欢迎回来",
+      "subtitle": "请登录以继续",
+      "description": "输入您的凭据以访问您的账户"
+    }
+  },
+  "Navbar": {
+    "home": "首页",
+    "about": "关于我们",
+    "services": "服务",
+    "pricing": "价格",
+    "track": "跟踪货物",
+    "contact": "联系我们",
+    "login": "登录",
+    "signup": "注册",
+    "dashboard": "控制面板",
+    "logout": "退出登录",
+    "support": "支持",
+    "faq": "常见问题",
+    "blog": "博客"
+  },
+  "Footer": {
+    "copyright": "© {year} JINGO EXPRESS DELIVERY",
+    "about": "关于我们",
+    "quickLinks": "快速链接",
+    "contact": "联系我们",
+    "followUs": "关注我们",
+    "allRightsReserved": "保留所有权利",
+    "privacyPolicy": "隐私政策",
+    "termsOfService": "服务条款"
+  },
+  "hero": {
+    "title": "快速可靠的物流解决方案",
+    "subtitle": "您值得信赖的全球运输和交付合作伙伴",
+    "trackPlaceholder": "输入跟踪号码",
+    "trackButton": "立即跟踪",
+    "getQuote": "获取报价",
+    "learnMore": "了解更多"
+  },
+  "tracking": {
+    "title": "跟踪您的货物",
+    "trackingNumber": "跟踪号码",
+    "status": "状态",
+    "location": "当前位置",
+    "estimatedDelivery": "预计送达日期",
+    "history": "历史记录",
+    "noResults": "未找到与此号码匹配的货物",
+    "enterTracking": "请输入一个跟踪号码",
+    "lastUpdated": "最后更新时间",
+    "shipmentDetails": "货物详情",
+    "trackingUpdated": "跟踪信息已更新",
+    "placeholder": "输入跟踪号码",
+    "track": "跟踪货物",
+    "currentLocation": "当前位置"
+  },
+  "admin": {
+    "dashboard": "管理员控制面板",
+    "orders": "管理订单",
+    "users": "管理用户",
+    "tracking": "管理跟踪",
+    "branding": "品牌管理",
+    "analytics": "数据分析",
+    "settings": "管理员设置",
+    "reports": "报告",
+    "logs": "系统日志",
+    "roles": "用户角色",
+    "permissions": "权限"
+  },
+  "order": {
+    "placeOrder": "下订单",
+    "senderInfo": "发件人信息",
+    "recipientInfo": "收件人信息",
+    "packageDetails": "包裹详情",
+    "deliveryType": "送货类型",
+    "standard": "标准",
+    "express": "特快",
+    "overnight": "隔夜",
+    "submit": "提交订单",
+    "cancel": "取消",
+    "pending": "待处理",
+    "inTransit": "运输中",
+    "delivered": "已送达",
+    "cancelled": "已取消",
+    "trackingNumber": "跟踪号码",
+    "weight": "重量",
+    "dimensions": "尺寸",
+    "fragile": "易碎品",
+    "insurance": "保险",
+    "paymentMethod": "支付方式",
+    "orderSummary": "订单摘要",
+    "cashOnDelivery": "货到付款",
+    "paidOnline": "在线支付",
+    "create": {
+      "title": "创建新订单",
+      "senderInfo": "发件人信息",
+      "recipientInfo": "收件人信息",
+      "packageDetails": "包裹详情",
+      "deliveryOptions": "送货选项",
+      "reviewOrder": "订单审核",
+      "continue": "继续",
+      "placeOrder": "下订单",
+      "back": "返回",
+      "weight": "包裹重量 (公斤)",
+      "dimensions": "尺寸 (厘米)",
+      "length": "长度",
+      "width": "宽度",
+      "height": "高度",
+      "description": "包裹描述",
+      "deliveryType": "送货类型",
+      "standard": "标准",
+      "express": "特快",
+      "overnight": "隔夜",
+      "fragile": "易碎物品",
+      "insurance": "添加保险",
+      "paymentMethod": "支付方式",
+      "payOnline": "在线支付",
+      "cashOnDelivery": "货到付款"
+    }
+  },
+  "chat": {
+    "title": "客户支持",
+    "selectOrder": "选择一个订单进行聊天",
+    "typeMessage": "输入您的消息...",
+    "send": "发送",
+    "admin": "管理员",
+    "you": "您",
+    "chatHistory": "聊天记录",
+    "noMessages": "暂无消息",
+    "newMessage": "新消息",
+    "messagePlaceholder": "在这里输入您的消息...",
+    "reply": "回复",
+    "closeChat": "关闭聊天",
+    "endChat": "结束聊天"
+  },
+  "contact": {
+    "title": "联系我们",
+    "subtitle": "有问题吗？我们很乐意为您提供帮助。",
+    "formTitle": "给我们留言",
+    "formDesc": "我们通常会在 24 小时内回复。",
+    "name": "姓名",
+    "namePlaceholder": "您的全名",
+    "email": "电子邮件",
+    "emailPlaceholder": "你的@示例.com",
+    "message": "消息",
+    "messagePlaceholder": "告诉我们您的疑虑",
+    "send": "发送消息",
+    "sending": "发送中...",
+    "successMsg": "您的消息已成功发送",
+    "errorMsg": "发送消息时出错。请重试",
+    "phone": "电话号码",
+    "subject": "主题",
+    "clear": "清除",
+    "sendAnother": "发送另一条消息",
+    "officeTitle": "我们的办公室",
+    "officeAddress": "物流大道 123 号, 400 套房\n城市, 国家",
+    "phoneLabel": "电话:",
+    "emailLabel": "电子邮件:",
+    "hoursLabel": "办公时间:",
+    "officeImgAlt": "办公大楼",
+    "getStartedTitle": "准备好发货了吗？",
+    "getStartedDesc": "创建一个账户或为您的货物申请报价。我们的团队将协助您做出最佳决定。",
+    "trackButton": "跟踪货物"
+  },
+  "pricing": {
+    "title": "价格方案",
+    "subtitle": "选择适合您需求的方案",
+    "basic": {
+      "name": "基础版",
+      "description": "适合个人使用",
+      "features": [
+        "每月最多 5 批货物",
+        "标准送货",
+        "电子邮件支持"
+      ]
+    },
+    "standard": {
+      "name": "标准版",
+      "description": "适合小型企业",
+      "features": [
+        "每月最多 20 批货物",
+        "特快送货",
+        "优先电子邮件支持",
+        "实时跟踪"
+      ]
+    },
+    "premium": {
+      "name": "高级版",
+      "description": "最适合大型企业",
+      "features": [
+        "无限货物",
+        "隔夜送货",
+        "24/7 电话支持",
+        "专属客户经理",
+        "定制集成"
+      ]
+    },
+    "loading": "加载中...",
+    "popular": "最受欢迎",
+    "selected": "已选择",
+    "select": "选择此方案",
+    "getStarted": "立即开始",
+    "faq": {
+      "title": "常见问题",
+      "q1": {
+        "question": "我可以随时更改我的方案吗？",
+        "answer": "是的，您可以随时升级或降级您的方案。更改将立即生效。"
+      },
+      "q2": {
+        "question": "有免费试用吗？",
+        "answer": "是的，我们为所有方案提供 14 天免费试用。无需信用卡。"
+      },
+      "q3": {
+        "question": "接受哪些支付方式？",
+        "answer": "我们接受所有主要的信用卡、PayPal 和年度方案的银行转账。"
+      }
+    }
+  },
+  "notifications": {
+    "newOrder": "收到新订单",
+    "orderUpdated": "订单状态已更新",
+    "messageReceived": "您收到了一条新消息",
+    "shipmentDelivered": "货物成功送达",
+    "shipmentDelayed": "货物延迟",
+    "errorOccurred": "发生错误",
+    "systemAlert": "系统警报",
+    "orderCreated": "订单创建成功",
+    "paymentProcessed": "付款处理成功"
+  },
+  "modals": {
+    "confirmDeleteTitle": "您确定吗？",
+    "confirmDeleteMessage": "此操作无法撤销。",
+    "ok": "确定",
+    "cancel": "取消",
+    "close": "关闭",
+    "proceed": "继续",
+    "discardChanges": "放弃更改",
+    "confirmAction": "确认操作",
+    "warning": "警告"
+  },
+  "errors": {
+    "requiredField": "此字段为必填项",
+    "invalidEmail": "请输入有效的电子邮件地址",
+    "minLength": "输入内容太短",
+    "maxLength": "输入内容太长",
+    "networkError": "网络错误。请重试",
+    "unknownError": "发生未知错误",
+    "invalidTrackingNumber": "跟踪号码无效",
+    "permissionDenied": "权限不足",
+    "notFound": "未找到项目",
+    "paymentFailed": "付款失败。请重试"
+  },
+  "dashboard": {
+    "overview": {
+      "title": "控制面板概览",
+      "totalOrders": "总订单数",
+      "pendingOrders": "待处理订单",
+      "inTransit": "运输中",
+      "delivered": "已送达",
+      "recentActivity": "近期活动",
+      "viewAll": "查看全部"
+    },
+    "orders": {
+      "title": "我的订单",
+      "trackingNumber": "跟踪号码",
+      "status": "状态",
+      "date": "日期",
+      "amount": "金额",
+      "actions": "操作",
+      "viewDetails": "查看详情",
+      "noOrders": "未找到订单",
+      "track": "跟踪"
+    },
+    "profile": {
+      "title": "个人资料设置",
+      "personalInfo": "个人信息",
+      "updateProfile": "更新个人资料",
+      "changePassword": "更改密码",
+      "notifications": "通知",
+      "preferences": "偏好设置",
+      "saveChanges": "保存更改"
+    },
+    "settings": "设置",
+    "support": "支持",
+    "totalOrders": "总订单数",
+    "successful": "成功",
+    "cancelled": "已取消",
+    "totalSpent": "总支出",
+    "quickActions": "快速操作",
+    "deliveredOrders": "已送达订单",
+    "viewDetails": "查看详情",
+    "manageAccount": "管理账户"
+  },
+ "about": {
+    "title": "关于我们",
+    "subtitle": "全球物流领域的领导者",
+    "description": "我们在全球范围内提供全面的运输和物流解决方案，专注于速度、可靠性和客户满意度。",
+    "mission": "我们的使命是在物流领域提供卓越表现。",
+    "missionText": "我们致力于提供最快、最可靠的运输解决方案，以无与伦比的服务质量连接全球的企业和个人。",
+    "vision": "我们的愿景是成为全球最值得信赖的运输合作伙伴。",
+    "visionText": "我们设想一个距离不再是贸易障碍的世界，通过无缝的物流解决方案连接全球的每一个角落。",
+    "valuesTitle": "我们的核心价值",
+    "valueGlobal": "全球覆盖",
+    "valueGlobalDesc": "以可靠的运输解决方案连接全球企业。",
+    "valueReliability": "可靠性",
+    "valueReliabilityDesc": "始终如一、值得信赖的服务，您可以完全依靠。",
+    "valueSecurity": "安全性",
+    "valueSecurityDesc": "确保您的包裹安全无虞地送达。",
+    "valueExcellence": "卓越",
+    "valueExcellenceDesc": "致力于提供最高质量的服务。",
+    "statsTitle": "我们的影响",
+    "statClients": "满意客户",
+    "statShipments": "已送达货物",
+    "statCountries": "服务国家"
+  },
+  "services": {
+    "title": "我们的服务",
+    "description": "探索我们全方位的物流服务，旨在满足您的运输和交付需求。从航空货运到海关支持，我们为您的业务提供端到端解决方案。",
+    "airFreight": "航空货运",
+    "airFreightDesc": "快速的国际航空运输服务",
+    "oceanFreight": "海洋货运",
+    "oceanFreightDesc": "经济高效的海运解决方案",
+    "landTransport": "陆路运输",
+    "landTransportDesc": "可靠的地面运输",
+    "cargoStorage": "货物仓储",
+    "cargoStorageDesc": "安全的仓储设施",
+    "expressDelivery": "特快送货",
+    "expressDeliveryDesc": "紧急货物的优先处理",
+    "customsSupport": "海关支持",
+    "customsSupportDesc": "协助处理进出口法规"
+  },
+  "faq": {
+    "title": "常见问题 (FAQ)",
+    "subtitle": "查找有关我们服务的常见问题的答案",
+    "shipping": {
+      "title": "运输和交付",
+      "q1": {
+        "question": "交付需要多长时间？",
+        "answer": "交付时间因所选的运输选项和目的地而异。标准运输通常需要 3-7 个工作日，特快需要 1-3 个工作日，隔夜运输在下一个工作日交付。"
+      },
+      "q2": {
+        "question": "你们提供哪些运输选项？",
+        "answer": "我们提供标准、特快和隔夜运输选项。您可以在我们的服务页面上找到每项服务的详细信息。"
+      },
+      "q3": {
+        "question": "你们进行国际运输吗？",
+        "answer": "是的，我们提供到许多国家的国际运输。国际运输的运输时间和费用因目的地而异。"
+      },
+      "q4": {
+        "question": "哪些物品我不能运送？",
+        "answer": "我们不能运送危险材料、易腐物品或法律禁止的物品。如果您不确定特定物品的运输限制，请联系我们。"
+      }
+    },
+    "tracking": {
+      "title": "跟踪和交付",
+      "q1": {
+        "question": "如何跟踪我的货物？",
+        "answer": "您可以通过在我们的跟踪页面或我们网站上的跟踪部分输入跟踪号码来跟踪您的货物。"
+      },
+      "q2": {
+        "question": "如果我的包裹丢失或损坏怎么办？",
+        "answer": "如果您的包裹丢失或损坏，请立即联系我们的客户支持。我们将根据我们的条款和条件与您一起解决问题。"
+      },
+      "q3": {
+        "question": "发货后可以更改送货地址吗？",
+        "answer": "一旦包裹在运输途中，可能无法始终更改地址。如果您需要修改送货地址，请立即联系我们的支持团队。"
+      }
+    },
+    "payment": {
+      "title": "付款和账单",
+      "q1": {
+        "question": "你们接受哪些支付方式？",
+        "answer": "我们接受所有主要的信用卡、PayPal 和年度方案的银行转账。"
+      },
+      "q2": {
+        "question": "你们提供包裹保险吗？",
+        "answer": "是的，我们为贵重包裹提供可选保险。可以在运输过程中添加保险。"
+      },
+      "q3": {
+        "question": "我可以取消货物吗？",
+        "answer": "您可以在包裹被揽收或处理之前取消货物。一旦包裹在运输途中，取消是不可能的，但您可以根据服务要求退货。"
+      }
+    },
+    "general": {
+      "title": "一般问题",
+      "q1": {
+        "question": "如何联系客户支持？",
+        "answer": "您可以通过我们的联系页面、电子邮件或在办公时间内通过电话联系我们的客户支持团队。"
+      },
+      "q2": {
+        "question": "你们的办公时间是多久？",
+        "answer": "我们周一至周五东部时间上午 8:00 至下午 6:00 营业。我们的在线服务全天候 24/7 可用。"
+      }
+    }
+  },
+  "terms": {
+    "title": "服务条款",
+    "subtitle": "使用我们服务的法律条款",
+    "introduction": {
+      "title": "简介",
+      "content": "这些服务条款管辖您对我们快递服务的使用。通过访问和使用我们的服务，您同意并承诺遵守这些条款。如果您不同意这些条款，则不应使用我们的服务。"
+    },
+    "services": {
+      "title": "服务使用",
+      "content": "我们的快递服务仅用于合法目的。您同意不将我们的服务用于任何非法或禁止的活动。在使用我们发货时，您必须提供关于包裹及其内容的准确信息。"
+    },
+    "liability": {
+      "title": "责任限制",
+      "content": "我们的责任仅限于所支付的运输服务费用。我们对因使用我们的服务而产生的任何间接、偶然或后果性损害概不负责。"
+    },
+    "insurance": {
+      "title": "包裹保险",
+      "content": "我们为贵重包裹提供可选保险。覆盖范围和条款在我们的保险政策中有详细说明。索赔必须在交付后 30 天内提交。"
+    },
+    "forceMajeure": {
+      "title": "不可抗力",
+      "content": "对于因超出我们合理控制范围的情况（包括但不限于自然灾害、政府行为或其他不可预见的事件）而导致的任何服务延迟或未能履行，我们概不负责。"
+    },
+    "governingLaw": {
+      "title": "管辖法律",
+      "content": "这些条款受我们公司注册地司法管辖区的法律管辖并根据其解释。"
+    }
+  },
+  "privacy": {
+    "title": "隐私政策",
+    "subtitle": "我们如何收集、使用和保护您的信息",
+    "introduction": {
+      "title": "简介",
+      "content": "您的隐私对我们很重要。本隐私政策解释了当您访问我们的网站并使用我们的快递服务时，我们如何收集、使用、披露和保护您的信息。"
+    },
+    "informationCollection": {
+      "title": "我们收集的信息",
+      "content": "当您使用我们的服务时，我们可能会通过各种方式收集您的信息：\n\n- 个人身份信息（姓名、电子邮件、电话号码、地址）\n- 运输和交付信息（收件人详情、包裹描述）\n- 支付信息（通过第三方提供商安全处理）\n- 用于网站功能和分析的使用数据和 Cookie"
+    },
+    "informationUsage": {
+      "title": "我们如何使用您的信息",
+      "content": "我们使用收集到的信息来：\n\n- 处理和跟踪您的货物\n- 就您的订单与您沟通\n- 改进我们的服务和网站功能\n- 履行法律义务"
+    },
+    "dataSecurity": {
+      "title": "数据安全",
+      "content": "我们采取合理的安全措施来保护您的个人信息免受未经授权的访问、更改、披露或破坏。所有数据在传输过程中都会加密并安全存储。"
+    },
+    "userRights": {
+      "title": "您的权利",
+      "content": "您有权访问、更新或要求删除您的个人信息。您可以随时联系我们行使这些权利。我们将在 30 天内回复您的请求。"
+    },
+    "policyChanges": {
+      "title": "本政策的变更",
+      "content": "我们可能会不时更新本隐私政策。我们将通过在此页面上发布新政策并更新生效日期来通知您任何更改。"
+    }
+  },
+  "support": {
+    "title": "支持中心",
+    "subtitle": "获取您运输所需的帮助",
+    "contactMethods": {
+      "title": "联系方式",
+      "email": {
+        "title": "电子邮件支持",
+        "description": "给我们发送电子邮件，我们将在 24 小时内回复",
+        "address": "support@jingoexpress.com"
+      },
+      "phone": {
+        "title": "电话支持",
+        "description": "在办公时间致电我们",
+        "number": "+1 (800) 123-4567",
+        "hours": "周一至周五：东部时间 8:00 AM - 6:00 PM"
+      },
+      "chat": {
+        "title": "实时聊天",
+        "description": "与我们的支持团队进行实时交谈"
+      }
+    },
+    "helpTopics": {
+      "title": "帮助主题",
+      "shipping": {
+        "title": "运输问题",
+        "description": "发送或接收包裹时的问题"
+      },
+      "tracking": {
+        "title": "跟踪问题",
+        "description": "跟踪您的货物时遇到的困难"
+      },
+      "billing": {
+        "title": "账单查询",
+        "description": "有关付款和发票的问题"
+      },
+      "account": {
+        "title": "账户管理",
+        "description": "您的账户或个人资料问题"
+      }
+    },
+    "selfHelp": {
+      "title": "自助资源",
+      "faqLink": "搜索常见问题部分",
+      "knowledgeBase": "知识库",
+      "videoTutorials": "视频教程"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "登录您的账户",
+      "subtitle": "欢迎回来！请登录以继续",
+      "email": "电子邮件地址",
+      "password": "密码",
+      "rememberMe": "记住我",
+      "forgotPassword": "忘记密码？",
+      "signIn": "登录",
+      "noAccount": "还没有账户？",
+      "signUpNow": "立即注册",
+      "signInGoogle": "使用 Google 登录",
+      "signInFacebook": "使用 Facebook 登录"
+    },
+    "register": {
+      "title": "创建您的账户",
+      "subtitle": "今天加入我们，轻松发货",
+      "name": "全名",
+      "email": "电子邮件地址",
+      "password": "密码",
+      "confirmPassword": "确认密码",
+      "createAccount": "创建账户",
+      "alreadyAccount": "已有账户？",
+      "signIn": "登录"
+    },
+    "forgotPassword": {
+      "title": "重置您的密码",
+      "subtitle": "输入您的电子邮件以接收重置链接",
+      "email": "电子邮件地址",
+      "sendReset": "发送重置链接",
+      "backToLogin": "返回登录"
+    },
+    "resetPassword": {
+      "title": "设置新密码",
+      "subtitle": "为您的账户创建一个新密码",
+      "password": "新密码",
+      "confirmPassword": "确认新密码",
+      "updatePassword": "更新密码"
+    }
+  },
+  "payment": {
+    "title": "支付信息",
+    "subtitle": "完成付款以完成订单",
+    "cardNumber": "卡号",
+    "expiryDate": "有效期",
+    "cvv": "CVV 码",
+    "cardholderName": "持卡人姓名",
+    "billingAddress": "账单地址",
+    "processPayment": "处理付款",
+    "totalAmount": "总金额",
+    "success": "付款成功！",
+    "failure": "付款失败"
+  },
+  "settings": {
+    "title": "账户设置",
+    "general": "常规设置",
+    "security": "安全设置",
+    "notifications": "通知设置",
+    "billing": "账单信息",
+    "integrations": "第三方集成",
+    "save": "保存设置",
+    "cancel": "取消"
+  },
+  "validation": {
+    "required": "此字段为必填项",
+    "email": "请输入有效的电子邮件",
+    "minLength": "必须至少包含 {min} 个字符",
+    "maxLength": "最多只能包含 {max} 个字符",
+    "passwordMatch": "密码不匹配",
+    "positiveNumber": "必须是正数",
+    "invalidTracking": "跟踪号码格式无效"
+  },
+  "error": {
+    "notFound": "找不到页面",
+    "serverError": "发生服务器错误",
+    "unauthorized": "未经授权的访问",
+    "forbidden": "禁止访问",
+    "retry": "重试",
+    "goHome": "返回首页"
+  }
+}
